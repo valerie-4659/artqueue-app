@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="" width="96">
+  <img src="assets/banner.jpg" alt="" width="100%">
 </p>
 
 <h1 align="center">ArtQueue</h1>
